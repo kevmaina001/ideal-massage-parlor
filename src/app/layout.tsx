@@ -15,7 +15,7 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
-const siteUrl = "https://www.idealbarberandbeauty.co.ke";
+const siteUrl = "https://www.idealspandbarber.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
