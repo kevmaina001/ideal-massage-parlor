@@ -20,6 +20,8 @@ export const business = {
   lng: 36.8730506,
   rating: 5.0,
   reviewCount: 52,
+  // Nearby landmarks/neighbourhoods used for local-SEO copy and structured data.
+  nearbyAreas: ["TRM", "Garden City", "Mountain Mall", "Roasters", "Garden Estate"],
   hours: [
     { day: "Monday", time: "8:00 AM – 8:00 PM" },
     { day: "Tuesday", time: "8:00 AM – 8:00 PM" },

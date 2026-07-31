@@ -19,8 +19,8 @@ const siteUrl = "https://www.idealspandbarber.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: `${business.displayName} | Massage, Spa & Barbershop on Thika Road, Nairobi`,
-  description: `${business.displayName} at Akai Plaza, Thika Road, Nairobi. 5.0★ rated massage, spa & barbershop offering deep tissue massage, facials, nails, haircuts and beard grooming. Book on WhatsApp.`,
+  title: `${business.displayName} | Massage, Spa & Barbershop near TRM, Garden City & Mountain Mall`,
+  description: `${business.displayName} at Akai Plaza, Thika Road, Nairobi — minutes from TRM, Garden City, Mountain Mall, Roasters and Garden Estate. 5.0★ rated massage, spa & barbershop offering deep tissue massage, facials, nails, haircuts and beard grooming. Book on WhatsApp.`,
   keywords: [
     "massage Thika Road",
     "spa Thika Road",
@@ -31,13 +31,19 @@ export const metadata: Metadata = {
     "facials Nairobi",
     "haircut Nairobi",
     "kunyoa ndevu",
+    "massage near TRM",
+    "spa near Garden City",
+    "barber near Mountain Mall",
+    "spa Garden Estate Nairobi",
+    "massage Roasters Thika Road",
+    "beauty salon near me Thika Road",
   ],
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
-    title: `${business.displayName} | Thika Road, Nairobi`,
+    title: `${business.displayName} | Near TRM, Garden City & Mountain Mall, Nairobi`,
     description:
-      "5.0★ rated massage, spa & barbershop at Akai Plaza, Thika Road. Deep tissue massage, facials, nails, haircuts & beard grooming. Book on WhatsApp.",
+      "5.0★ rated massage, spa & barbershop at Akai Plaza, Thika Road — minutes from TRM, Garden City, Mountain Mall, Roasters and Garden Estate. Book on WhatsApp.",
     url: siteUrl,
     locale: "en_KE",
     images: ["/images/hero-massage-african.jpg"],
@@ -72,6 +78,10 @@ const jsonLd = {
     latitude: business.lat,
     longitude: business.lng,
   },
+  areaServed: [
+    { "@type": "Place", name: "Thika Road, Nairobi" },
+    ...business.nearbyAreas.map((area) => ({ "@type": "Place", name: area })),
+  ],
   url: siteUrl,
   sameAs: [business.facebook],
   openingHoursSpecification: [

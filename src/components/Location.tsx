@@ -10,6 +10,10 @@ export function Location() {
           </p>
           <h2 className="font-display text-4xl text-ink md:text-5xl">Location &amp; Hours</h2>
           <p className="mt-5 text-base font-medium text-ink">{business.address}</p>
+          <p className="mt-2 text-sm text-ink-soft">
+            Minutes from {business.nearbyAreas.join(", ")} &mdash; an easy stop if you&rsquo;re
+            already in the area.
+          </p>
 
           <dl className="mt-8 divide-y divide-line border-t border-line">
             {business.hours.map((h) => (

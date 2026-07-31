@@ -1,5 +1,9 @@
 const faqs = [
   {
+    q: "Do you serve clients from TRM, Garden City, Mountain Mall, Roasters or Garden Estate?",
+    a: "Yes — we're right on Thika Road at Akai Plaza, an easy stop whether you're coming from TRM, Garden City, Mountain Mall (directly opposite us), Roasters or Garden Estate.",
+  },
+  {
     q: "Do you take walk-ins, or do I need to book?",
     a: "Walk-ins are welcome, but booking on WhatsApp first helps us guarantee you a slot, especially on weekends.",
   },
@@ -17,7 +21,7 @@ const faqs = [
   },
   {
     q: "Where exactly are you located?",
-    a: "7 Thika Road, Akai Plaza, Nairobi — see the map above for directions.",
+    a: "7 Thika Road, Akai Plaza, Nairobi — opposite Mountain Mall, close to Garden City and TRM. See the map above for directions.",
   },
 ];
 

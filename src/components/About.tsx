@@ -29,9 +29,10 @@ export function About() {
             Where the spa table meets the barber&rsquo;s chair
           </h2>
           <p className="mt-6 max-w-lg text-ink-soft">
-            Tucked into Akai Plaza on Thika Road, {business.displayName} has built its
-            reputation one massage, one facial, and one haircut at a time &mdash; earning a
-            perfect 5.0★ rating on Google.
+            Tucked into Akai Plaza on Thika Road &mdash; just minutes from TRM, Garden City and
+            Mountain Mall &mdash; {business.displayName} has built its reputation one massage,
+            one facial, and one haircut at a time &mdash; earning a perfect 5.0★ rating on
+            Google.
           </p>
           <p className="mt-4 max-w-lg text-ink-soft">
             It&rsquo;s a business built on service, not scale &mdash; the kind of place where
