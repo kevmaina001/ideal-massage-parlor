@@ -1,8 +1,19 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { business, waLink } from "@/lib/business";
+
+const slides = [
+  {
+    src: "/images/hero-massage-african.jpg",
+    alt: "Massage therapist at work in the spa treatment room, Ideal Barber and Beauty Parlour",
+  },
+  {
+    src: "/images/hero-barbershop.jpg",
+    alt: "Interior of Ideal Barber and Beauty Parlour, Thika Road",
+  },
+];
 
 const glimpses = [
   { label: "Massage", image: "/images/service-massage.jpg" },
@@ -11,10 +22,20 @@ const glimpses = [
   { label: "Haircuts", image: "/images/service-barber.jpg" },
 ];
 
+const SLIDE_INTERVAL = 5500;
+
 export function Hero() {
   const sectionRef = useRef<HTMLElement>(null);
   const imageRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  useEffect(() => {
+    const id = setInterval(() => {
+      setActiveSlide((i) => (i + 1) % slides.length);
+    }, SLIDE_INTERVAL);
+    return () => clearInterval(id);
+  }, []);
 
   useEffect(() => {
     const section = sectionRef.current;
@@ -61,14 +82,22 @@ export function Hero() {
         className="absolute inset-0 duration-500 ease-out will-change-transform"
         style={{ transform: "scale(1.08)", transitionProperty: "transform" }}
       >
-        <Image
-          src="/images/hero-massage.jpg"
-          alt="Calm massage and spa treatment room at Ideal Barber and Beauty Parlour, Thika Road"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover"
-        />
+        {slides.map((slide, i) => (
+          <div
+            key={slide.src}
+            className="absolute inset-0 transition-opacity duration-[1400ms] ease-in-out"
+            style={{ opacity: i === activeSlide ? 1 : 0 }}
+          >
+            <Image
+              src={slide.src}
+              alt={slide.alt}
+              fill
+              priority={i === 0}
+              sizes="100vw"
+              className="object-cover"
+            />
+          </div>
+        ))}
         <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/55 to-ink/20" />
       </div>
 
@@ -124,6 +153,20 @@ export function Hero() {
             </div>
           ))}
           <span className="text-xs text-ivory/60">+ waxing, steaming, colouring &amp; more</span>
+        </div>
+
+        <div className="mt-10 flex items-center gap-2.5">
+          {slides.map((slide, i) => (
+            <button
+              key={slide.src}
+              onClick={() => setActiveSlide(i)}
+              aria-label={`Show slide ${i + 1}`}
+              aria-current={i === activeSlide}
+              className={`h-1.5 rounded-full transition-all duration-300 ${
+                i === activeSlide ? "w-8 bg-ivory" : "w-4 bg-ivory/35 hover:bg-ivory/60"
+              }`}
+            />
+          ))}
         </div>
       </div>
     </section>
