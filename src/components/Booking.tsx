@@ -68,15 +68,18 @@ export function Booking() {
               <optgroup label="Barber">
                 <option>Haircut</option>
                 <option>Beard trim / shave</option>
+                <option>Hair colouring</option>
                 <option>Kids&rsquo; haircut</option>
               </optgroup>
               <optgroup label="Beauty & Nails">
                 <option>Manicure / Pedicure</option>
                 <option>Facial treatment</option>
+                <option>Waxing</option>
                 <option>Body scrub</option>
               </optgroup>
               <optgroup label="Spa & Massage">
                 <option>Deep tissue massage</option>
+                <option>Steaming</option>
                 <option>Full-body spa</option>
               </optgroup>
             </select>

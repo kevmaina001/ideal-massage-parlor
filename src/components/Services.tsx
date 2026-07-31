@@ -9,7 +9,12 @@ const categories = [
     alt: "Barber giving a precision fade haircut",
     description:
       "Precision fades, classic cuts and a proper beard shape-up — finished the Ideal way.",
-    items: ["Classic & skin-fade haircuts", "Beard trim & hot shave (kunyoa ndevu)", "Kids' haircuts"],
+    items: [
+      "Classic & skin-fade haircuts",
+      "Beard trim & hot shave (kunyoa ndevu)",
+      "Hair colouring",
+      "Kids' haircuts",
+    ],
     message: "Hi, I'd like to enquire about a barber appointment.",
   },
   {
@@ -18,7 +23,7 @@ const categories = [
     image: "/images/service-nails.jpg",
     alt: "Manicure treatment at Ideal Barber and Beauty Parlour",
     description: "Professional nail care and gentle, skin-specific facials with visible results.",
-    items: ["Manicure & pedicure", "Facial treatments", "Body scrub"],
+    items: ["Manicure & pedicure", "Facial treatments", "Waxing", "Body scrub"],
     message: "Hi, I'd like to enquire about beauty & nail services.",
   },
   {
@@ -27,7 +32,7 @@ const categories = [
     image: "/images/service-massage.jpg",
     alt: "Deep tissue massage treatment",
     description: "Mary's deep tissue sessions are the most-praised treatment in our reviews.",
-    items: ["Deep tissue massage", "Relaxation massage", "Full-body spa treatment"],
+    items: ["Deep tissue massage", "Relaxation massage", "Steaming", "Full-body spa treatment"],
     message: "Hi, I'd like to enquire about spa & massage services.",
   },
 ];

@@ -4,6 +4,13 @@ import { useEffect, useRef } from "react";
 import Image from "next/image";
 import { business, waLink } from "@/lib/business";
 
+const glimpses = [
+  { label: "Haircuts", image: "/images/service-barber.jpg" },
+  { label: "Massage", image: "/images/service-massage.jpg" },
+  { label: "Facials", image: "/images/about-facial.jpg" },
+  { label: "Nails", image: "/images/service-nails.jpg" },
+];
+
 export function Hero() {
   const sectionRef = useRef<HTMLElement>(null);
   const imageRef = useRef<HTMLDivElement>(null);
@@ -106,6 +113,18 @@ export function Hero() {
               reviews
             </span>
           </div>
+        </div>
+
+        <div className="mt-10 flex flex-wrap items-center gap-x-7 gap-y-4">
+          {glimpses.map((g) => (
+            <div key={g.label} className="flex items-center gap-2.5">
+              <div className="relative h-11 w-11 shrink-0 overflow-hidden rounded-full ring-2 ring-ivory/30">
+                <Image src={g.image} alt={g.label} fill sizes="44px" className="object-cover" />
+              </div>
+              <span className="text-xs font-medium text-ivory/80">{g.label}</span>
+            </div>
+          ))}
+          <span className="text-xs text-ivory/60">+ waxing, steaming, colouring &amp; more</span>
         </div>
       </div>
     </section>
