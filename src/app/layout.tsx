@@ -45,6 +45,9 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
   },
+  verification: {
+    google: "cpeI7ZvzdGtt2auNLVViROSIDms9AxxNJ0XG5Ej88Z0",
+  },
 };
 
 const jsonLd = {
