@@ -1,10 +1,59 @@
+"use client";
+
+import { useEffect, useRef } from "react";
 import Image from "next/image";
 import { business, waLink } from "@/lib/business";
 
 export function Hero() {
+  const sectionRef = useRef<HTMLElement>(null);
+  const imageRef = useRef<HTMLDivElement>(null);
+  const contentRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const section = sectionRef.current;
+    const image = imageRef.current;
+    const content = contentRef.current;
+    if (!section || !image || !content) return;
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (window.matchMedia("(pointer: coarse)").matches) return;
+
+    let frame = 0;
+
+    function handleMove(e: MouseEvent) {
+      const rect = section!.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width - 0.5;
+      const y = (e.clientY - rect.top) / rect.height - 0.5;
+
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        image!.style.transform = `scale(1.08) translate3d(${x * -18}px, ${y * -18}px, 0)`;
+        content!.style.transform = `translate3d(${x * 12}px, ${y * 8}px, 0)`;
+      });
+    }
+
+    function handleLeave() {
+      cancelAnimationFrame(frame);
+      image!.style.transform = "scale(1.08) translate3d(0, 0, 0)";
+      content!.style.transform = "translate3d(0, 0, 0)";
+    }
+
+    section.addEventListener("mousemove", handleMove);
+    section.addEventListener("mouseleave", handleLeave);
+    return () => {
+      section.removeEventListener("mousemove", handleMove);
+      section.removeEventListener("mouseleave", handleLeave);
+      cancelAnimationFrame(frame);
+    };
+  }, []);
+
   return (
-    <section id="home" className="relative overflow-hidden">
-      <div className="absolute inset-0">
+    <section ref={sectionRef} id="home" className="relative overflow-hidden">
+      <div
+        ref={imageRef}
+        className="absolute inset-0 duration-500 ease-out will-change-transform"
+        style={{ transform: "scale(1.08)", transitionProperty: "transform" }}
+      >
         <Image
           src="/images/hero-barbershop.jpg"
           alt="Interior of Ideal Barber and Beauty Parlour, Thika Road"
@@ -16,7 +65,11 @@ export function Hero() {
         <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/55 to-ink/20" />
       </div>
 
-      <div className="relative mx-auto flex min-h-[86vh] max-w-6xl flex-col justify-end px-6 pb-20 pt-40">
+      <div
+        ref={contentRef}
+        className="relative mx-auto flex min-h-[86vh] max-w-6xl flex-col justify-end px-6 pb-20 pt-40 duration-300 ease-out will-change-transform"
+        style={{ transitionProperty: "transform" }}
+      >
         <p className="mb-4 text-xs font-medium tracking-[0.25em] text-rose-light uppercase">
           Thika Road, Akai Plaza · Nairobi
         </p>
