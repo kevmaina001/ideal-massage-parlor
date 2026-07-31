@@ -1,9 +1,9 @@
 import Image from "next/image";
 
 const team = [
-  { initial: "P", name: "Peter", role: "Barber — fades, cuts & beard shaping" },
   { initial: "M", name: "Mary", role: "Massage therapist — deep tissue & relaxation" },
   { initial: "S", name: "Sylvia", role: "Beautician — facials & skin treatments" },
+  { initial: "P", name: "Peter", role: "Barber — fades, cuts & beard shaping" },
 ];
 
 export function About() {
@@ -25,12 +25,12 @@ export function About() {
             About Ideal
           </p>
           <h2 className="font-display text-4xl leading-tight text-ink md:text-5xl">
-            Where the barber&rsquo;s chair meets the spa table
+            Where the spa table meets the barber&rsquo;s chair
           </h2>
           <p className="mt-6 max-w-lg text-ink-soft">
             Tucked into Akai Plaza on Thika Road, Ideal Barber and Beauty Parlour has built its
-            reputation one haircut, one massage, and one facial at a time &mdash; earning a
-            perfect 5.0★ average across 52 Google reviews.
+            reputation one massage, one facial, and one haircut at a time &mdash; earning a
+            perfect 5.0★ rating on Google.
           </p>
           <p className="mt-4 max-w-lg text-ink-soft">
             It&rsquo;s a business built on service, not scale &mdash; the kind of place where

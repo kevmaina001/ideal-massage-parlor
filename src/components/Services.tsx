@@ -3,6 +3,16 @@ import { waLink } from "@/lib/business";
 
 const categories = [
   {
+    key: "spa",
+    title: "Spa & Massage",
+    image: "/images/service-massage.jpg",
+    alt: "Deep tissue massage treatment",
+    description:
+      "Our most-booked treatment — Mary's deep tissue sessions are the most-praised in our reviews.",
+    items: ["Deep tissue massage", "Relaxation massage", "Steaming", "Full-body spa treatment"],
+    message: "Hi, I'd like to enquire about spa & massage services.",
+  },
+  {
     key: "barber",
     title: "Barber",
     image: "/images/service-barber.jpg",
@@ -25,15 +35,6 @@ const categories = [
     description: "Professional nail care and gentle, skin-specific facials with visible results.",
     items: ["Manicure & pedicure", "Facial treatments", "Waxing", "Body scrub"],
     message: "Hi, I'd like to enquire about beauty & nail services.",
-  },
-  {
-    key: "spa",
-    title: "Spa & Massage",
-    image: "/images/service-massage.jpg",
-    alt: "Deep tissue massage treatment",
-    description: "Mary's deep tissue sessions are the most-praised treatment in our reviews.",
-    items: ["Deep tissue massage", "Relaxation massage", "Steaming", "Full-body spa treatment"],
-    message: "Hi, I'd like to enquire about spa & massage services.",
   },
 ];
 

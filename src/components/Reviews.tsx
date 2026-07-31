@@ -54,8 +54,7 @@ export function Reviews() {
         <div className="mt-5 flex items-center justify-center gap-2 text-ink">
           <span className="text-rose">★★★★★</span>
           <span className="text-sm">
-            <strong>{business.rating.toFixed(1)}</strong> average from{" "}
-            <strong>{business.reviewCount}</strong> Google reviews
+            <strong>{business.rating.toFixed(1)}</strong> average rating on Google
           </span>
         </div>
       </div>
@@ -102,7 +101,7 @@ export function Reviews() {
           rel="noopener"
           className="text-sm font-medium text-ink underline underline-offset-4 hover:text-rose"
         >
-          Read all {business.reviewCount} reviews on Google
+          Read our reviews on Google
         </a>
       </p>
     </section>
