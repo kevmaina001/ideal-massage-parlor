@@ -1,7 +1,7 @@
 "use client";
 
 import { FormEvent } from "react";
-import { business } from "@/lib/business";
+import { business, defaultBookingMessage } from "@/lib/business";
 
 export function Booking() {
   function handleSubmit(e: FormEvent<HTMLFormElement>) {
@@ -14,7 +14,7 @@ export function Booking() {
     const notes = String(data.get("notes") ?? "").trim();
 
     const lines = [
-      "Hi Ideal Barber & Beauty, I'd like to book an appointment.",
+      defaultBookingMessage,
       `Name: ${name}`,
       `Service: ${service}`,
     ];

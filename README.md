@@ -1,6 +1,6 @@
-# Ideal Barber and Beauty Parlour — Website
+# Ideal Spa & Barber — Website
 
-Marketing website for Ideal Barber and Beauty Parlour (Thika Road, Akai Plaza, Nairobi). Built with Next.js, TypeScript, and Tailwind CSS.
+Marketing website for Ideal Spa & Barber (registered as "Ideal Barber and Beauty Parlour" on Google Business Profile), Thika Road, Akai Plaza, Nairobi. Built with Next.js, TypeScript, and Tailwind CSS.
 
 ## Getting Started
 

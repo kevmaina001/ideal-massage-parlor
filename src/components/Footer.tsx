@@ -1,4 +1,4 @@
-import { business, waLink } from "@/lib/business";
+import { business, defaultBookingMessage, waLink } from "@/lib/business";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -7,7 +7,7 @@ export function Footer() {
     <footer className="bg-ink text-ivory/70">
       <div className="mx-auto grid max-w-6xl gap-10 px-6 py-16 md:grid-cols-3">
         <div>
-          <p className="font-display text-lg text-ivory">Ideal Barber &amp; Beauty</p>
+          <p className="font-display text-lg text-ivory">{business.displayName}</p>
           <p className="mt-3 text-sm">{business.address}</p>
         </div>
 
@@ -26,7 +26,7 @@ export function Footer() {
             <li><a href={business.telHref} className="hover:text-rose-light">{business.phoneDisplay}</a></li>
             <li>
               <a
-                href={waLink("Hi Ideal Barber & Beauty, I'd like to book an appointment.")}
+                href={waLink(defaultBookingMessage)}
                 target="_blank"
                 rel="noopener"
                 className="hover:text-rose-light"
@@ -44,7 +44,7 @@ export function Footer() {
       </div>
 
       <div className="border-t border-ivory/10 px-6 py-6 text-center text-xs">
-        © {year} Ideal Barber and Beauty Parlour. All rights reserved.
+        © {year} {business.displayName}. All rights reserved.
       </div>
     </footer>
   );

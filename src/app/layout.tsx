@@ -19,13 +19,13 @@ const siteUrl = "https://www.idealbarberandbeauty.co.ke";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Ideal Barber and Beauty Parlour | Barber, Spa & Beauty on Thika Road, Nairobi",
-  description:
-    "Ideal Barber and Beauty Parlour at Akai Plaza, Thika Road, Nairobi. 5.0★ rated barbershop, spa & beauty salon offering haircuts, beard grooming, massage, facials and nails. Book on WhatsApp.",
+  title: `${business.displayName} | Massage, Spa & Barbershop on Thika Road, Nairobi`,
+  description: `${business.displayName} at Akai Plaza, Thika Road, Nairobi. 5.0★ rated massage, spa & barbershop offering deep tissue massage, facials, nails, haircuts and beard grooming. Book on WhatsApp.`,
   keywords: [
+    "massage Thika Road",
+    "spa Thika Road",
     "barber Thika Road",
     "barbershop Nairobi",
-    "spa Thika Road",
     "beauty salon Akai Plaza",
     "massage Nairobi",
     "facials Nairobi",
@@ -35,12 +35,12 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
-    title: "Ideal Barber and Beauty Parlour | Thika Road, Nairobi",
+    title: `${business.displayName} | Thika Road, Nairobi`,
     description:
-      "5.0★ rated barbershop, spa & beauty salon at Akai Plaza, Thika Road. Haircuts, beard grooming, massage, facials & nails. Book on WhatsApp.",
+      "5.0★ rated massage, spa & barbershop at Akai Plaza, Thika Road. Deep tissue massage, facials, nails, haircuts & beard grooming. Book on WhatsApp.",
     url: siteUrl,
     locale: "en_KE",
-    images: ["/images/hero-barbershop.jpg"],
+    images: ["/images/hero-massage-african.jpg"],
   },
   twitter: {
     card: "summary_large_image",
@@ -50,8 +50,12 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": ["BarberShop", "BeautySalon", "DaySpa"],
+  // `name` intentionally matches the registered Google Business Profile name exactly,
+  // to avoid a NAP mismatch. The new brand is expressed as an alternateName until the
+  // GBP listing itself is renamed to match.
   name: business.name,
-  image: `${siteUrl}/images/hero-barbershop.jpg`,
+  alternateName: business.displayName,
+  image: `${siteUrl}/images/hero-massage-african.jpg`,
   telephone: `+${business.phoneIntl}`,
   priceRange: "KES",
   address: {

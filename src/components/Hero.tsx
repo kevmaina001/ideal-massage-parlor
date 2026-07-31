@@ -2,16 +2,16 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { business, waLink } from "@/lib/business";
+import { business, defaultBookingMessage, waLink } from "@/lib/business";
 
 const slides = [
   {
     src: "/images/hero-massage-african.jpg",
-    alt: "Massage therapist at work in the spa treatment room, Ideal Barber and Beauty Parlour",
+    alt: "Massage therapist at work in the spa treatment room, Ideal Spa & Barber",
   },
   {
     src: "/images/hero-barbershop.jpg",
-    alt: "Interior of Ideal Barber and Beauty Parlour, Thika Road",
+    alt: "Interior of Ideal Spa & Barber, Thika Road",
   },
 ];
 
@@ -121,7 +121,7 @@ export function Hero() {
 
         <div className="mt-9 flex flex-wrap items-center gap-4">
           <a
-            href={waLink("Hi Ideal Barber & Beauty, I'd like to book an appointment.")}
+            href={waLink(defaultBookingMessage)}
             target="_blank"
             rel="noopener"
             className="rounded-full bg-rose px-7 py-3.5 text-sm font-medium text-ivory transition-colors hover:bg-rose-dark"

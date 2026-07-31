@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { business, waLink } from "@/lib/business";
+import { business, defaultBookingMessage, waLink } from "@/lib/business";
 import { StatusBadge } from "./StatusBadge";
 
 const navLinks = [
@@ -19,7 +19,7 @@ export function Header() {
     <header className="sticky top-0 z-50 border-b border-line bg-ivory/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <Link href="#home" className="font-display text-xl tracking-tight text-ink">
-          Ideal <span className="text-rose">Barber &amp; Beauty</span>
+          Ideal <span className="text-rose">Spa &amp; Barber</span>
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">
@@ -40,7 +40,7 @@ export function Header() {
             Call
           </a>
           <a
-            href={waLink("Hi Ideal Barber & Beauty, I'd like to book an appointment.")}
+            href={waLink(defaultBookingMessage)}
             target="_blank"
             rel="noopener"
             className="rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-ivory transition-colors hover:bg-rose"
@@ -81,7 +81,7 @@ export function Header() {
               Call {business.phoneDisplay}
             </a>
             <a
-              href={waLink("Hi Ideal Barber & Beauty, I'd like to book an appointment.")}
+              href={waLink(defaultBookingMessage)}
               target="_blank"
               rel="noopener"
               className="rounded-full bg-ink px-5 py-3 text-center text-sm font-medium text-ivory"

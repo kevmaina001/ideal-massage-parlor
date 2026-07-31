@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { business } from "@/lib/business";
 
 const team = [
   { initial: "M", name: "Mary", role: "Massage therapist — deep tissue & relaxation" },
@@ -13,7 +14,7 @@ export function About() {
         <div className="relative aspect-[4/5] overflow-hidden rounded-2xl">
           <Image
             src="/images/about-facial.jpg"
-            alt="Facial treatment at Ideal Barber and Beauty Parlour"
+            alt="Facial treatment at Ideal Spa & Barber"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
             className="object-cover"
@@ -28,7 +29,7 @@ export function About() {
             Where the spa table meets the barber&rsquo;s chair
           </h2>
           <p className="mt-6 max-w-lg text-ink-soft">
-            Tucked into Akai Plaza on Thika Road, Ideal Barber and Beauty Parlour has built its
+            Tucked into Akai Plaza on Thika Road, {business.displayName} has built its
             reputation one massage, one facial, and one haircut at a time &mdash; earning a
             perfect 5.0★ rating on Google.
           </p>

@@ -31,7 +31,7 @@ const categories = [
     key: "beauty",
     title: "Beauty & Nails",
     image: "/images/service-nails.jpg",
-    alt: "Manicure treatment at Ideal Barber and Beauty Parlour",
+    alt: "Manicure treatment at Ideal Spa & Barber",
     description: "Professional nail care and gentle, skin-specific facials with visible results.",
     items: ["Manicure & pedicure", "Facial treatments", "Waxing", "Body scrub"],
     message: "Hi, I'd like to enquire about beauty & nail services.",

@@ -1,7 +1,7 @@
-import { business, waLink } from "@/lib/business";
+import { business, defaultBookingMessage, waLink } from "@/lib/business";
 
 export function FloatingCta() {
-  const message = "Hi Ideal Barber & Beauty, I'd like to book an appointment.";
+  const message = defaultBookingMessage;
 
   return (
     <>

@@ -1,5 +1,9 @@
 export const business = {
+  // Matches the registered Google Business Profile name exactly — used only
+  // for schema.org/NAP-sensitive fields so the site never mismatches the GBP listing.
   name: "Ideal Barber and Beauty Parlour",
+  // The brand name shown in visible site copy (nav, footer, headings, WhatsApp messages).
+  displayName: "Ideal Spa & Barber",
   shortName: "Ideal",
   phoneDisplay: "0759 963702",
   phoneIntl: "254759963702",
@@ -26,6 +30,8 @@ export const business = {
     { day: "Sunday", time: "10:00 AM – 8:00 PM" },
   ],
 } as const;
+
+export const defaultBookingMessage = `Hi ${business.displayName}, I'd like to book an appointment.`;
 
 export function waLink(message: string) {
   return `https://wa.me/${business.phoneIntl}?text=${encodeURIComponent(message)}`;

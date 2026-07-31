@@ -1,10 +1,11 @@
 import type { MetadataRoute } from "next";
+import { business } from "@/lib/business";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Ideal Barber and Beauty Parlour",
-    short_name: "Ideal",
-    description: "Barber, spa & beauty on Thika Road, Akai Plaza, Nairobi.",
+    name: business.displayName,
+    short_name: business.shortName,
+    description: "Massage, spa & barbershop on Thika Road, Akai Plaza, Nairobi.",
     start_url: "/",
     display: "standalone",
     background_color: "#faf6f1",
