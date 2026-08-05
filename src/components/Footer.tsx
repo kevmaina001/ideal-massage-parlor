@@ -1,4 +1,5 @@
 import { business, defaultBookingMessage, waLink } from "@/lib/business";
+import { Logo } from "./Logo";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -7,7 +8,7 @@ export function Footer() {
     <footer className="bg-ink text-ivory/70">
       <div className="mx-auto grid max-w-6xl gap-10 px-6 py-16 md:grid-cols-3">
         <div>
-          <p className="font-display text-lg text-ivory">{business.displayName}</p>
+          <Logo invert />
           <p className="mt-3 text-sm">{business.address}</p>
         </div>
 

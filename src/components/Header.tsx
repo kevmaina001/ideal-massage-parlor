@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
 import { business, defaultBookingMessage, waLink } from "@/lib/business";
+import { Logo } from "./Logo";
 import { StatusBadge } from "./StatusBadge";
 
 const navLinks = [
@@ -18,9 +18,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-ivory/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <Link href="#home" className="font-display text-xl tracking-tight text-ink">
-          Ideal <span className="text-rose">Spa &amp; Barber</span>
-        </Link>
+        <Logo />
 
         <nav className="hidden items-center gap-8 md:flex">
           {navLinks.map((l) => (
