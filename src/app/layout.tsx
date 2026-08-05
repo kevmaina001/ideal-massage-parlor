@@ -65,6 +65,7 @@ const jsonLd = {
   name: business.name,
   alternateName: business.displayName,
   image: `${siteUrl}/images/hero-massage-african.jpg`,
+  logo: `${siteUrl}/apple-icon`,
   telephone: `+${business.phoneIntl}`,
   priceRange: "KES",
   address: {
