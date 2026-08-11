@@ -8,7 +8,7 @@ export function Footer() {
     <footer className="bg-ink text-ivory/70">
       <div className="mx-auto grid max-w-6xl gap-10 px-6 py-16 md:grid-cols-3">
         <div>
-          <Logo invert />
+          <Logo className="h-14 w-14" />
           <p className="mt-3 text-sm">{business.address}</p>
         </div>
 
